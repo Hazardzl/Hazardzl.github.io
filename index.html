@@ -71,8 +71,25 @@ body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;colo
   text-decoration:none;color:var(--k);font-weight:900;font-size:17px;box-shadow:5px 5px 0 var(--k)}
 .tg svg{width:28px;height:28px}
 .help p{color:var(--w);font-size:13px;font-weight:600;margin-top:12px;opacity:.9}
+.proofimg{margin-top:34px;text-align:center}
+.proofimg h2{font-family:Bangers,Impact,sans-serif;font-weight:400;font-size:34px;letter-spacing:1px;color:var(--y);-webkit-text-stroke:1.5px var(--k);paint-order:stroke fill;text-shadow:3px 3px 0 var(--k);transform:rotate(-2deg)}
+.shots{display:flex;justify-content:center;gap:12px;margin-top:14px}
+.shots figure{background:#fff;border:4px solid var(--k);border-radius:16px;padding:6px;box-shadow:5px 5px 0 var(--k);width:48%}
+.shots figure:first-child{transform:rotate(-3deg)}.shots figure:last-child{transform:rotate(3deg)}
+.shots img{width:100%;display:block;border-radius:10px}
+.shots figcaption{font-family:Bangers,Impact,sans-serif;font-size:17px;letter-spacing:.5px;margin-top:5px}
+.proofimg p{color:#fff;font-size:12.5px;font-weight:600;margin-top:14px;opacity:.9}
 .note{text-align:center;color:#fff;font-weight:800;font-size:14px;margin-top:30px}
 footer{text-align:center;color:rgba(255,255,255,.75);font-size:12px;margin-top:30px}
+@media(min-width:1100px){
+  .proofimg{margin:0;height:0}
+  .proofimg h2,.proofimg p{display:none}
+  .shots{display:block;margin:0}
+  .shots figure{position:fixed;top:335px;width:min(300px,calc((100vw - 560px)/2 - 40px),calc((100vh - 380px)*.68));z-index:2}
+  .shots figure:first-child{left:calc(50% - 280px);transform:translateX(-100%) rotate(-4deg)}
+  .shots figure:last-child{left:calc(50% + 280px);transform:rotate(4deg)}
+  .shots figcaption{font-size:22px}
+}
 @media(max-width:380px){.logo h1{font-size:62px}.logo h1 span{font-size:50px}.btn .t{font-size:23px}}
 </style>
 </head>
@@ -128,6 +145,15 @@ footer{text-align:center;color:rgba(255,255,255,.75);font-size:12px;margin-top:3
       <svg class="fl" viewBox="0 0 60 40"><rect width="60" height="40" fill="#009c3b"/><path d="M30 4 56 20 30 36 4 20z" fill="#ffdf00"/><circle cx="30" cy="20" r="8.5" fill="#002776"/></svg>
     </div>
   </nav>
+
+  <section class="proofimg">
+    <h2>REAL RESULTS 💸</h2>
+    <div class="shots">
+      <figure><img src="img/hallway-novembro.webp" alt="TikTok Creator Rewards, November 2026: $2,855.06"><figcaption>$2,855 IN 1 MONTH</figcaption></figure>
+      <figure><img src="img/hallway-2026.webp" alt="TikTok Creator Rewards, 2026 total: $3,464.36"><figcaption>$3,464 IN 2026</figcaption></figure>
+    </div>
+    <p>Real TikTok Creator Rewards dashboard of one of our channels. Results vary.</p>
+  </section>
 
   <p class="note">🎓 Student support is inside the course</p>
 
