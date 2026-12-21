@@ -159,5 +159,19 @@ footer{text-align:center;color:rgba(255,255,255,.75);font-size:12px;margin-top:3
 
   <footer>© 2026 That One Kid</footer>
 </div>
+<script>
+/* contador grátis (abacus.jasoncameron.dev). Abra a página com ?me=1 uma vez pra não contar suas próprias visitas. */
+(function(){
+  var NS='hzl-links-7k2q', API='https://abacus.jasoncameron.dev/hit/'+NS+'/';
+  try{ if(location.search.indexOf('me=1')>-1) localStorage.setItem('hzl_me','1'); }catch(e){}
+  var me=false; try{ me=localStorage.getItem('hzl_me')==='1'; }catch(e){}
+  function hit(k){ if(me) return; try{ fetch(API+k,{keepalive:true,mode:'cors'}).catch(function(){}); }catch(e){} }
+  hit('visitas');
+  var map={en:'clique-en',de:'clique-de',pt:'clique-pt'};
+  document.querySelectorAll('.links .btn').forEach(function(b){
+    for(var c in map){ if(b.classList.contains(c)){ (function(k){ b.addEventListener('click',function(){ hit(k); }); })(map[c]); } }
+  });
+})();
+</script>
 </body>
 </html>

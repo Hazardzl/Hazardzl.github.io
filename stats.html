@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>Números</title>
+<style>body{font-family:system-ui,sans-serif;background:#111;color:#fff;max-width:480px;margin:40px auto;padding:0 16px}
+h1{font-size:22px}.r{display:flex;justify-content:space-between;background:#222;border-radius:12px;padding:16px 18px;margin:10px 0;font-size:18px}
+.r b{font-size:26px;color:#ffd400}p{color:#aaa;font-size:14px}</style></head>
+<body><h1>📊 Página de links</h1>
+<div class="r"><span>Visitas na página</span><b id="visitas">…</b></div>
+<div class="r"><span>Cliques no curso EN</span><b id="clique-en">…</b></div>
+<div class="r"><span>Cliques no DE (em breve)</span><b id="clique-de">…</b></div>
+<div class="r"><span>Cliques no PT (em breve)</span><b id="clique-pt">…</b></div>
+<p id="taxa"></p>
+<p>Contagem desde 21/12/2026. Suas próprias visitas não contam neste aparelho depois que você abrir hazardzl.github.io/?me=1 uma vez.</p>
+<script>
+var NS='hzl-links-7k2q',v={};
+Promise.all(['visitas','clique-en','clique-de','clique-pt'].map(function(k){
+  return fetch('https://abacus.jasoncameron.dev/get/'+NS+'/'+k).then(function(r){return r.json()}).then(function(j){v[k]=j.value||0}).catch(function(){v[k]=0})
+    .then(function(){document.getElementById(k).textContent=v[k]});
+})).then(function(){ if(v.visitas) document.getElementById('taxa').textContent='Taxa de clique no curso EN: '+(100*v['clique-en']/v.visitas).toFixed(1)+'%'; });
+</script></body></html>
